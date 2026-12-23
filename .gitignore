@@ -1,0 +1,38 @@
+﻿# Sensitive environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Credentials and private keys
+**/credentials*
+**/*secret*
+**/serviceaccount*
+**/id_rsa*
+**/id_ed25519*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.jks
+**/*.keystore
+**/key.properties
+**/google-services.json
+**/GoogleService-Info.plist
+
+# Generated dependencies and build output
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/build/
+**/node_modules/
+**/dist/
+**/.gradle/
+**/.flutter-plugins-dependencies
+**/coverage/
+
+# Installed Flutter SDK (not YENKO project source)
+flutter/
+
+# Local machine configuration
+**/local.properties
